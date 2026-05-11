@@ -1,0 +1,11 @@
+<launch>
+  <node pkg="services_package"
+        type="AA_server.py"
+        name="AA_circle_server"
+        output="screen"/>
+
+  <node pkg="services_package"
+        type="AA_client.py"
+        name="AA_circle_client"
+        output="screen"/>
+</launch>
