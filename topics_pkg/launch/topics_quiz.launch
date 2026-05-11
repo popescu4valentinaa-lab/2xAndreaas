@@ -1,0 +1,6 @@
+<launch>
+
+    <node pkg="topics_pkg" type="topics_quiz_node.py" name="topics_quiz_node" output="screen">
+    </node>
+
+</launch>
